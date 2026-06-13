@@ -1,0 +1,3 @@
+- Ejercicio 1: Deward Francisco Reyes Sosa - 100075688
+- Ejercicio 2: Marcos Xavier Rodríguez Santana - 100078312
+- Ejercicio ICPC: Manuel De Jesús Rodríguez Mancebo - 100066302
